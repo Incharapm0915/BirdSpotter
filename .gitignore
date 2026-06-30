@@ -1,0 +1,61 @@
+﻿# Python virtual environments
+.venv/
+tflite_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Flutter/Android build artifacts
+build/
+.dart_tool/
+.gradle/
+local.properties
+
+# Large dataset files
+bird_dataset/
+bird_data/
+temp_downloads/
+
+# Large model files
+*.h5
+*.keras
+
+# Converted models
+converted_models/
+deployed_model/
+tflite_models/
+
+# Log and report files
+*.csv
+*.log
+classification_report.txt
+training_summary.txt
+corruption_report.txt
+
+# Generated data
+data_splits/
+confusion_matrix_analysis/
+indian_bird_training/
+indian_bird_images/
+
+# Zip archives
+*.zip
+
+# IDE
+.vscode/
+*.code-workspace
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc large binaries
+*.apk
+*.aab
+*.ipa

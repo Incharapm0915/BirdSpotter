@@ -1,0 +1,22 @@
+{
+  "model_name": "Bird Audio Classifier 200",
+  "num_classes": 226,
+  "input_shape": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "output_shape": [
+    1,
+    226
+  ],
+  "accuracy": 0.0,
+  "top5_accuracy": 0.0,
+  "quantized_accuracy": 0.0,
+  "training_samples": 439,
+  "validation_samples": 110,
+  "sample_rate": 22050,
+  "duration": 5,
+  "n_mels": 128
+}

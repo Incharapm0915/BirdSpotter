@@ -1,0 +1,31 @@
+{
+  "labels": [
+    "Asian-Green-Bee-Eater",
+    "Brown-Headed-Barbet",
+    "Cattle-Egret",
+    "Common Tailorbird",
+    "Common-Kingfisher",
+    "Common-Myna",
+    "Common-Rosefinch",
+    "Common-Tailorbird",
+    "Forest-Wagtail",
+    "Gray-Wagtail",
+    "Hoopoe",
+    "House-Crow",
+    "Indian-Grey-Hornbill",
+    "Indian-Peacock",
+    "Indian-Pitta",
+    "Indian-Roller",
+    "Jungle-Babbler",
+    "Northern-Lapwing",
+    "Pigeon",
+    "Red-Wattled-Lapwing",
+    "Ruddy-Shelduck",
+    "Rufous-Treepie",
+    "Sarus-Crane",
+    "White-Breasted-Kingfisher",
+    "White-Breasted-Waterhen",
+    "White-Wagtail"
+  ],
+  "num_classes": 26
+}

@@ -1,0 +1,113 @@
+{
+  "total_folders": 226,
+  "birds_with_audio": 196,
+  "birds_without_audio": 30,
+  "coverage_percent": 86.72566371681415,
+  "excellent_birds": 104,
+  "good_birds": 4,
+  "ok_birds": 6,
+  "low_birds": 82,
+  "demo_birds_ready": 10,
+  "top_20_birds": [
+    {
+      "name": "Rusty Blackbird",
+      "folder": "011.Rusty_Blackbird",
+      "samples": 30
+    },
+    {
+      "name": "Bobolink",
+      "folder": "013.Bobolink",
+      "samples": 30
+    },
+    {
+      "name": "Indigo Bunting",
+      "folder": "014.Indigo_Bunting",
+      "samples": 30
+    },
+    {
+      "name": "Lazuli Bunting",
+      "folder": "015.Lazuli_Bunting",
+      "samples": 30
+    },
+    {
+      "name": "Painted Bunting",
+      "folder": "016.Painted_Bunting",
+      "samples": 30
+    },
+    {
+      "name": "Cardinal",
+      "folder": "017.Cardinal",
+      "samples": 30
+    },
+    {
+      "name": "Spotted Catbird",
+      "folder": "018.Spotted_Catbird",
+      "samples": 30
+    },
+    {
+      "name": "Eastern Towhee",
+      "folder": "021.Eastern_Towhee",
+      "samples": 30
+    },
+    {
+      "name": "Shiny Cowbird",
+      "folder": "027.Shiny_Cowbird",
+      "samples": 30
+    },
+    {
+      "name": "Brown Creeper",
+      "folder": "028.Brown_Creeper",
+      "samples": 30
+    },
+    {
+      "name": "American Crow",
+      "folder": "029.American_Crow",
+      "samples": 30
+    },
+    {
+      "name": "Fish Crow",
+      "folder": "030.Fish_Crow",
+      "samples": 30
+    },
+    {
+      "name": "Purple Finch",
+      "folder": "035.Purple_Finch",
+      "samples": 30
+    },
+    {
+      "name": "Northern Flicker",
+      "folder": "036.Northern_Flicker",
+      "samples": 30
+    },
+    {
+      "name": "Acadian Flycatcher",
+      "folder": "037.Acadian_Flycatcher",
+      "samples": 30
+    },
+    {
+      "name": "Great Crested Flycatcher",
+      "folder": "038.Great_Crested_Flycatcher",
+      "samples": 30
+    },
+    {
+      "name": "Least Flycatcher",
+      "folder": "039.Least_Flycatcher",
+      "samples": 30
+    },
+    {
+      "name": "Vermilion Flycatcher",
+      "folder": "042.Vermilion_Flycatcher",
+      "samples": 30
+    },
+    {
+      "name": "Frigatebird",
+      "folder": "044.Frigatebird",
+      "samples": 30
+    },
+    {
+      "name": "Northern Fulmar",
+      "folder": "045.Northern_Fulmar",
+      "samples": 30
+    }
+  ]
+}

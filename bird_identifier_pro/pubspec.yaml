@@ -1,0 +1,64 @@
+name: chirp_and_click
+description: A dual-modal bird species recognition app with ML capabilities
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Machine Learning
+  tflite_flutter: ^0.10.1
+  image: ^4.1.7
+
+  # Media Handling
+  camera: ^0.10.6
+  image_picker: ^1.2.0
+  flutter_sound: ^9.2.13
+  file_picker: ^8.0.0
+
+  # UI / Animation / Fonts
+  flutter_animate: ^4.5.2
+  google_fonts: ^6.1.0
+
+  # Storage & State
+  path_provider: ^2.1.5
+  sqflite: ^2.4.2
+  provider: ^6.1.5
+
+  # Utilities
+  permission_handler: ^11.4.0
+  intl: ^0.19.0
+  geolocator: ^10.1.0
+  http: ^1.2.0
+  url_launcher: ^6.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/bird_classifier_226_quantized.tflite
+    - assets/models/bird_audio_model_quantized.tflite
+    - assets/models/labels.json
+    - assets/models/audio_labels.json
+    - assets/models/bird_species.json
+    - assets/icon/app_icon.png
+    - assets/models/indian_bird_labels.json
+    - assets/models/indian_bird_classifier_quantized.tflite
+

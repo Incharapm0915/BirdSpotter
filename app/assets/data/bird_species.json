@@ -1,0 +1,6582 @@
+{
+  "Black footed Albatross": {
+    "scientific_name": "black_footed_albatross",
+    "family": "Diomedeidae",
+    "habitat": [
+      "Open ocean",
+      "Coastal areas"
+    ],
+    "diet": [
+      "Fish",
+      "Squid",
+      "Crustaceans"
+    ],
+    "size": "Large",
+    "migration": "Highly migratory",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Long narrow wings",
+      "Excellent glider",
+      "Tube nose"
+    ],
+    "call_description": "Typical black footed albatross call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Pacific and Atlantic Oceans",
+    "interesting_facts": [
+      "Black footed Albatross is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Laysan Albatross": {
+    "scientific_name": "laysan_albatross",
+    "family": "Diomedeidae",
+    "habitat": [
+      "Open ocean",
+      "Coastal areas"
+    ],
+    "diet": [
+      "Fish",
+      "Squid",
+      "Crustaceans"
+    ],
+    "size": "Large",
+    "migration": "Highly migratory",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Long narrow wings",
+      "Excellent glider",
+      "Tube nose"
+    ],
+    "call_description": "Typical laysan albatross call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Pacific and Atlantic Oceans",
+    "interesting_facts": [
+      "Laysan Albatross is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Sooty Albatross": {
+    "scientific_name": "sooty_albatross",
+    "family": "Diomedeidae",
+    "habitat": [
+      "Open ocean",
+      "Coastal areas"
+    ],
+    "diet": [
+      "Fish",
+      "Squid",
+      "Crustaceans"
+    ],
+    "size": "Large",
+    "migration": "Highly migratory",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Long narrow wings",
+      "Excellent glider",
+      "Tube nose"
+    ],
+    "call_description": "Typical sooty albatross call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Pacific and Atlantic Oceans",
+    "interesting_facts": [
+      "Sooty Albatross is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Groove billed Ani": {
+    "scientific_name": "groove_billed_ani",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive groove billed ani features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical groove billed ani call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Groove billed Ani is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Crested Auklet": {
+    "scientific_name": "crested_auklet",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive crested auklet features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical crested auklet call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Crested Auklet is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Least Auklet": {
+    "scientific_name": "least_auklet",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive least auklet features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical least auklet call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Least Auklet is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Parakeet Auklet": {
+    "scientific_name": "parakeet_auklet",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive parakeet auklet features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical parakeet auklet call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Parakeet Auklet is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Rhinoceros Auklet": {
+    "scientific_name": "rhinoceros_auklet",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive rhinoceros auklet features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical rhinoceros auklet call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Rhinoceros Auklet is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Brewer Blackbird": {
+    "scientific_name": "brewer_blackbird",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive brewer blackbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical brewer blackbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Brewer Blackbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red winged Blackbird": {
+    "scientific_name": "red_winged_blackbird",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive red winged blackbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical red winged blackbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Red winged Blackbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Rusty Blackbird": {
+    "scientific_name": "rusty_blackbird",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive rusty blackbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical rusty blackbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Rusty Blackbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Yellow headed Blackbird": {
+    "scientific_name": "yellow_headed_blackbird",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive yellow headed blackbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical yellow headed blackbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Yellow headed Blackbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Bobolink": {
+    "scientific_name": "bobolink",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive bobolink features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical bobolink call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Bobolink is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Indigo Bunting": {
+    "scientific_name": "indigo_bunting",
+    "family": "Emberizidae",
+    "habitat": [
+      "Grassland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive indigo bunting features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical indigo bunting call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Indigo Bunting is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Lazuli Bunting": {
+    "scientific_name": "lazuli_bunting",
+    "family": "Emberizidae",
+    "habitat": [
+      "Grassland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive lazuli bunting features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical lazuli bunting call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Lazuli Bunting is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Painted Bunting": {
+    "scientific_name": "painted_bunting",
+    "family": "Emberizidae",
+    "habitat": [
+      "Grassland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive painted bunting features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical painted bunting call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Painted Bunting is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cardinal": {
+    "scientific_name": "cardinal",
+    "family": "Cardinalidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cardinal features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cardinal call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cardinal is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Spotted Catbird": {
+    "scientific_name": "spotted_catbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive spotted catbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical spotted catbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Spotted Catbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Gray Catbird": {
+    "scientific_name": "gray_catbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive gray catbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical gray catbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Gray Catbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Yellow breasted Chat": {
+    "scientific_name": "yellow_breasted_chat",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive yellow breasted chat features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical yellow breasted chat call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Yellow breasted Chat is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Eastern Towhee": {
+    "scientific_name": "eastern_towhee",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive eastern towhee features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical eastern towhee call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Eastern Towhee is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Chuck will Widow": {
+    "scientific_name": "chuck_will_widow",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive chuck will widow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical chuck will widow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Chuck will Widow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Brandt Cormorant": {
+    "scientific_name": "brandt_cormorant",
+    "family": "Phalacrocoracidae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive brandt cormorant features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical brandt cormorant call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Brandt Cormorant is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red faced Cormorant": {
+    "scientific_name": "red_faced_cormorant",
+    "family": "Phalacrocoracidae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive red faced cormorant features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical red faced cormorant call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Red faced Cormorant is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pelagic Cormorant": {
+    "scientific_name": "pelagic_cormorant",
+    "family": "Phalacrocoracidae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pelagic cormorant features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pelagic cormorant call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pelagic Cormorant is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Bronzed Cowbird": {
+    "scientific_name": "bronzed_cowbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive bronzed cowbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical bronzed cowbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Bronzed Cowbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Shiny Cowbird": {
+    "scientific_name": "shiny_cowbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive shiny cowbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical shiny cowbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Shiny Cowbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Brown Creeper": {
+    "scientific_name": "brown_creeper",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive brown creeper features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical brown creeper call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Brown Creeper is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "American Crow": {
+    "scientific_name": "american_crow",
+    "family": "Corvidae",
+    "habitat": [
+      "Urban"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive american crow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical american crow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "American Crow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Fish Crow": {
+    "scientific_name": "fish_crow",
+    "family": "Corvidae",
+    "habitat": [
+      "Urban"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive fish crow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical fish crow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Fish Crow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Black billed Cuckoo": {
+    "scientific_name": "black_billed_cuckoo",
+    "family": "Cuculidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive black billed cuckoo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical black billed cuckoo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Black billed Cuckoo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Mangrove Cuckoo": {
+    "scientific_name": "mangrove_cuckoo",
+    "family": "Cuculidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive mangrove cuckoo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical mangrove cuckoo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Mangrove Cuckoo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Yellow billed Cuckoo": {
+    "scientific_name": "yellow_billed_cuckoo",
+    "family": "Cuculidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive yellow billed cuckoo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical yellow billed cuckoo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Yellow billed Cuckoo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Gray crowned Rosy Finch": {
+    "scientific_name": "gray_crowned_rosy_finch",
+    "family": "Corvidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive gray crowned rosy finch features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical gray crowned rosy finch call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Gray crowned Rosy Finch is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Purple Finch": {
+    "scientific_name": "purple_finch",
+    "family": "Fringillidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive purple finch features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical purple finch call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Purple Finch is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Northern Flicker": {
+    "scientific_name": "northern_flicker",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive northern flicker features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical northern flicker call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Northern Flicker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Acadian Flycatcher": {
+    "scientific_name": "acadian_flycatcher",
+    "family": "Tyrannidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive acadian flycatcher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical acadian flycatcher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Acadian Flycatcher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Great Crested Flycatcher": {
+    "scientific_name": "great_crested_flycatcher",
+    "family": "Tyrannidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive great crested flycatcher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical great crested flycatcher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Great Crested Flycatcher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Least Flycatcher": {
+    "scientific_name": "least_flycatcher",
+    "family": "Tyrannidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive least flycatcher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical least flycatcher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Least Flycatcher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Olive sided Flycatcher": {
+    "scientific_name": "olive_sided_flycatcher",
+    "family": "Tyrannidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive olive sided flycatcher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical olive sided flycatcher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Olive sided Flycatcher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Scissor tailed Flycatcher": {
+    "scientific_name": "scissor_tailed_flycatcher",
+    "family": "Tyrannidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive scissor tailed flycatcher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical scissor tailed flycatcher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Scissor tailed Flycatcher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Vermilion Flycatcher": {
+    "scientific_name": "vermilion_flycatcher",
+    "family": "Tyrannidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive vermilion flycatcher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical vermilion flycatcher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Vermilion Flycatcher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Yellow bellied Flycatcher": {
+    "scientific_name": "yellow_bellied_flycatcher",
+    "family": "Tyrannidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive yellow bellied flycatcher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical yellow bellied flycatcher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Yellow bellied Flycatcher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Frigatebird": {
+    "scientific_name": "frigatebird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive frigatebird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical frigatebird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Frigatebird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Northern Fulmar": {
+    "scientific_name": "northern_fulmar",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive northern fulmar features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical northern fulmar call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Northern Fulmar is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Gadwall": {
+    "scientific_name": "gadwall",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive gadwall features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical gadwall call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Gadwall is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "American Goldfinch": {
+    "scientific_name": "american_goldfinch",
+    "family": "Fringillidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive american goldfinch features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical american goldfinch call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "American Goldfinch is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "European Goldfinch": {
+    "scientific_name": "european_goldfinch",
+    "family": "Fringillidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive european goldfinch features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical european goldfinch call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "European Goldfinch is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Boat tailed Grackle": {
+    "scientific_name": "boat_tailed_grackle",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive boat tailed grackle features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical boat tailed grackle call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Boat tailed Grackle is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Eared Grebe": {
+    "scientific_name": "eared_grebe",
+    "family": "Podicipedidae",
+    "habitat": [
+      "Wetland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive eared grebe features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical eared grebe call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Eared Grebe is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Horned Grebe": {
+    "scientific_name": "horned_grebe",
+    "family": "Podicipedidae",
+    "habitat": [
+      "Wetland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive horned grebe features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical horned grebe call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Horned Grebe is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pied billed Grebe": {
+    "scientific_name": "pied_billed_grebe",
+    "family": "Podicipedidae",
+    "habitat": [
+      "Wetland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pied billed grebe features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pied billed grebe call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pied billed Grebe is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Western Grebe": {
+    "scientific_name": "western_grebe",
+    "family": "Podicipedidae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive western grebe features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical western grebe call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Western Grebe is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Blue Grosbeak": {
+    "scientific_name": "blue_grosbeak",
+    "family": "Cardinalidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive blue grosbeak features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical blue grosbeak call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Blue Grosbeak is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Evening Grosbeak": {
+    "scientific_name": "evening_grosbeak",
+    "family": "Cardinalidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive evening grosbeak features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical evening grosbeak call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Evening Grosbeak is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pine Grosbeak": {
+    "scientific_name": "pine_grosbeak",
+    "family": "Cardinalidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pine grosbeak features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pine grosbeak call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pine Grosbeak is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Rose breasted Grosbeak": {
+    "scientific_name": "rose_breasted_grosbeak",
+    "family": "Cardinalidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive rose breasted grosbeak features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical rose breasted grosbeak call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Rose breasted Grosbeak is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pigeon Guillemot": {
+    "scientific_name": "pigeon_guillemot",
+    "family": "Unknown",
+    "habitat": [
+      "Urban"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pigeon guillemot features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pigeon guillemot call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pigeon Guillemot is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "California Gull": {
+    "scientific_name": "california_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive california gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical california gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "California Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Glaucous winged Gull": {
+    "scientific_name": "glaucous_winged_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive glaucous winged gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical glaucous winged gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Glaucous winged Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Heermann Gull": {
+    "scientific_name": "heermann_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive heermann gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical heermann gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Heermann Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Herring Gull": {
+    "scientific_name": "herring_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive herring gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical herring gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Herring Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Ivory Gull": {
+    "scientific_name": "ivory_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive ivory gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical ivory gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Ivory Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Ring billed Gull": {
+    "scientific_name": "ring_billed_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive ring billed gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical ring billed gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Ring billed Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Slaty backed Gull": {
+    "scientific_name": "slaty_backed_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive slaty backed gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical slaty backed gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Slaty backed Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Western Gull": {
+    "scientific_name": "western_gull",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive western gull features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical western gull call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Western Gull is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Anna Hummingbird": {
+    "scientific_name": "anna_hummingbird",
+    "family": "Trochilidae",
+    "habitat": [
+      "Gardens",
+      "Forest edges",
+      "Meadows"
+    ],
+    "diet": [
+      "Nectar",
+      "Small insects",
+      "Tree sap"
+    ],
+    "size": "Very small",
+    "migration": "Long-distance migrant",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Iridescent plumage",
+      "Rapid wing beat",
+      "Hovering ability"
+    ],
+    "call_description": "Typical anna hummingbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Americas",
+    "interesting_facts": [
+      "Anna Hummingbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Ruby throated Hummingbird": {
+    "scientific_name": "ruby_throated_hummingbird",
+    "family": "Trochilidae",
+    "habitat": [
+      "Gardens",
+      "Forest edges",
+      "Meadows"
+    ],
+    "diet": [
+      "Nectar",
+      "Small insects",
+      "Tree sap"
+    ],
+    "size": "Very small",
+    "migration": "Long-distance migrant",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Iridescent plumage",
+      "Rapid wing beat",
+      "Hovering ability"
+    ],
+    "call_description": "Typical ruby throated hummingbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Americas",
+    "interesting_facts": [
+      "Ruby throated Hummingbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Rufous Hummingbird": {
+    "scientific_name": "rufous_hummingbird",
+    "family": "Trochilidae",
+    "habitat": [
+      "Gardens",
+      "Forest edges",
+      "Meadows"
+    ],
+    "diet": [
+      "Nectar",
+      "Small insects",
+      "Tree sap"
+    ],
+    "size": "Very small",
+    "migration": "Long-distance migrant",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Iridescent plumage",
+      "Rapid wing beat",
+      "Hovering ability"
+    ],
+    "call_description": "Typical rufous hummingbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Americas",
+    "interesting_facts": [
+      "Rufous Hummingbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Green Violetear": {
+    "scientific_name": "green_violetear",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive green violetear features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical green violetear call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Green Violetear is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Long tailed Jaeger": {
+    "scientific_name": "long_tailed_jaeger",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive long tailed jaeger features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical long tailed jaeger call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Long tailed Jaeger is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pomarine Jaeger": {
+    "scientific_name": "pomarine_jaeger",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pomarine jaeger features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pomarine jaeger call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pomarine Jaeger is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Blue Jay": {
+    "scientific_name": "blue_jay",
+    "family": "Corvidae",
+    "habitat": [
+      "Forests",
+      "Parks",
+      "Suburban areas"
+    ],
+    "diet": [
+      "Nuts",
+      "Seeds",
+      "Insects",
+      "Small animals"
+    ],
+    "size": "Medium",
+    "migration": "Partial migrant",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Intelligent",
+      "Bold",
+      "Crest",
+      "Bright plumage"
+    ],
+    "call_description": "Typical blue jay call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "North America",
+    "interesting_facts": [
+      "Blue Jay is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Florida Jay": {
+    "scientific_name": "florida_jay",
+    "family": "Corvidae",
+    "habitat": [
+      "Forests",
+      "Parks",
+      "Suburban areas"
+    ],
+    "diet": [
+      "Nuts",
+      "Seeds",
+      "Insects",
+      "Small animals"
+    ],
+    "size": "Medium",
+    "migration": "Partial migrant",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Intelligent",
+      "Bold",
+      "Crest",
+      "Bright plumage"
+    ],
+    "call_description": "Typical florida jay call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "North America",
+    "interesting_facts": [
+      "Florida Jay is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Green Jay": {
+    "scientific_name": "green_jay",
+    "family": "Corvidae",
+    "habitat": [
+      "Forests",
+      "Parks",
+      "Suburban areas"
+    ],
+    "diet": [
+      "Nuts",
+      "Seeds",
+      "Insects",
+      "Small animals"
+    ],
+    "size": "Medium",
+    "migration": "Partial migrant",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Intelligent",
+      "Bold",
+      "Crest",
+      "Bright plumage"
+    ],
+    "call_description": "Typical green jay call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "North America",
+    "interesting_facts": [
+      "Green Jay is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Dark eyed Junco": {
+    "scientific_name": "dark_eyed_junco",
+    "family": "Unknown",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive dark eyed junco features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical dark eyed junco call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Dark eyed Junco is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Tropical Kingbird": {
+    "scientific_name": "tropical_kingbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive tropical kingbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical tropical kingbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Tropical Kingbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Gray Kingbird": {
+    "scientific_name": "gray_kingbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive gray kingbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical gray kingbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Gray Kingbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Belted Kingfisher": {
+    "scientific_name": "belted_kingfisher",
+    "family": "Alcedinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive belted kingfisher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical belted kingfisher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Belted Kingfisher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Green Kingfisher": {
+    "scientific_name": "green_kingfisher",
+    "family": "Alcedinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive green kingfisher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical green kingfisher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Green Kingfisher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pied Kingfisher": {
+    "scientific_name": "pied_kingfisher",
+    "family": "Alcedinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pied kingfisher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pied kingfisher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pied Kingfisher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Ringed Kingfisher": {
+    "scientific_name": "ringed_kingfisher",
+    "family": "Alcedinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive ringed kingfisher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical ringed kingfisher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Ringed Kingfisher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White breasted Kingfisher": {
+    "scientific_name": "white_breasted_kingfisher",
+    "family": "Alcedinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white breasted kingfisher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white breasted kingfisher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White breasted Kingfisher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red legged Kittiwake": {
+    "scientific_name": "red_legged_kittiwake",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive red legged kittiwake features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical red legged kittiwake call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Red legged Kittiwake is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Horned Lark": {
+    "scientific_name": "horned_lark",
+    "family": "Alaudidae",
+    "habitat": [
+      "Grassland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive horned lark features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical horned lark call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Horned Lark is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pacific Loon": {
+    "scientific_name": "pacific_loon",
+    "family": "Gaviidae",
+    "habitat": [
+      "Wetland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pacific loon features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pacific loon call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pacific Loon is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Mallard": {
+    "scientific_name": "mallard",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive mallard features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical mallard call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Mallard is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Western Meadowlark": {
+    "scientific_name": "western_meadowlark",
+    "family": "Alaudidae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive western meadowlark features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical western meadowlark call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Western Meadowlark is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Hooded Merganser": {
+    "scientific_name": "hooded_merganser",
+    "family": "Anatidae",
+    "habitat": [
+      "Wetland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive hooded merganser features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical hooded merganser call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Hooded Merganser is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red breasted Merganser": {
+    "scientific_name": "red_breasted_merganser",
+    "family": "Anatidae",
+    "habitat": [
+      "Wetland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive red breasted merganser features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical red breasted merganser call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Red breasted Merganser is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Mockingbird": {
+    "scientific_name": "mockingbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive mockingbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical mockingbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Mockingbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Nighthawk": {
+    "scientific_name": "nighthawk",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive nighthawk features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical nighthawk call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Nighthawk is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Clark Nutcracker": {
+    "scientific_name": "clark_nutcracker",
+    "family": "Alaudidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive clark nutcracker features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical clark nutcracker call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Clark Nutcracker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White breasted Nuthatch": {
+    "scientific_name": "white_breasted_nuthatch",
+    "family": "Unknown",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white breasted nuthatch features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white breasted nuthatch call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White breasted Nuthatch is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Baltimore Oriole": {
+    "scientific_name": "baltimore_oriole",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive baltimore oriole features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical baltimore oriole call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Baltimore Oriole is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Hooded Oriole": {
+    "scientific_name": "hooded_oriole",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive hooded oriole features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical hooded oriole call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Hooded Oriole is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Orchard Oriole": {
+    "scientific_name": "orchard_oriole",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive orchard oriole features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical orchard oriole call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Orchard Oriole is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Scott Oriole": {
+    "scientific_name": "scott_oriole",
+    "family": "Icteridae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive scott oriole features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical scott oriole call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Scott Oriole is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Ovenbird": {
+    "scientific_name": "ovenbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive ovenbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical ovenbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Ovenbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Brown Pelican": {
+    "scientific_name": "brown_pelican",
+    "family": "Pelecanidae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive brown pelican features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical brown pelican call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Brown Pelican is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White Pelican": {
+    "scientific_name": "white_pelican",
+    "family": "Pelecanidae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white pelican features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white pelican call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White Pelican is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Western Wood Pewee": {
+    "scientific_name": "western_wood_pewee",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive western wood pewee features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical western wood pewee call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Western Wood Pewee is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Sayornis": {
+    "scientific_name": "sayornis",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive sayornis features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical sayornis call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Sayornis is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "American Pipit": {
+    "scientific_name": "american_pipit",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive american pipit features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical american pipit call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "American Pipit is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Whip poor Will": {
+    "scientific_name": "whip_poor_will",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive whip poor will features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical whip poor will call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Whip poor Will is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Horned Puffin": {
+    "scientific_name": "horned_puffin",
+    "family": "Alcidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive horned puffin features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical horned puffin call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Horned Puffin is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Common Raven": {
+    "scientific_name": "common_raven",
+    "family": "Corvidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive common raven features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical common raven call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Common Raven is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White necked Raven": {
+    "scientific_name": "white_necked_raven",
+    "family": "Corvidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white necked raven features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white necked raven call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White necked Raven is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "American Redstart": {
+    "scientific_name": "american_redstart",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive american redstart features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical american redstart call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "American Redstart is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Geococcyx": {
+    "scientific_name": "geococcyx",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive geococcyx features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical geococcyx call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Geococcyx is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Loggerhead Shrike": {
+    "scientific_name": "loggerhead_shrike",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive loggerhead shrike features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical loggerhead shrike call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Loggerhead Shrike is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Great Grey Shrike": {
+    "scientific_name": "great_grey_shrike",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive great grey shrike features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical great grey shrike call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Great Grey Shrike is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Baird Sparrow": {
+    "scientific_name": "baird_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical baird sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Baird Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Black throated Sparrow": {
+    "scientific_name": "black_throated_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical black throated sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Black throated Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Brewer Sparrow": {
+    "scientific_name": "brewer_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical brewer sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Brewer Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Chipping Sparrow": {
+    "scientific_name": "chipping_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical chipping sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Chipping Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Clay colored Sparrow": {
+    "scientific_name": "clay_colored_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical clay colored sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Clay colored Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "House Sparrow": {
+    "scientific_name": "house_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical house sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "House Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Field Sparrow": {
+    "scientific_name": "field_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical field sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Field Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Fox Sparrow": {
+    "scientific_name": "fox_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical fox sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Fox Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Grasshopper Sparrow": {
+    "scientific_name": "grasshopper_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical grasshopper sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Grasshopper Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Harris Sparrow": {
+    "scientific_name": "harris_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical harris sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Harris Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Henslow Sparrow": {
+    "scientific_name": "henslow_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical henslow sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Henslow Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Le Conte Sparrow": {
+    "scientific_name": "le_conte_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical le conte sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Le Conte Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Lincoln Sparrow": {
+    "scientific_name": "lincoln_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical lincoln sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Lincoln Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Nelson Sharp tailed Sparrow": {
+    "scientific_name": "nelson_sharp_tailed_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical nelson sharp tailed sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Nelson Sharp tailed Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Savannah Sparrow": {
+    "scientific_name": "savannah_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical savannah sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Savannah Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Seaside Sparrow": {
+    "scientific_name": "seaside_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical seaside sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Seaside Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Song Sparrow": {
+    "scientific_name": "song_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical song sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Song Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Tree Sparrow": {
+    "scientific_name": "tree_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical tree sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Tree Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Vesper Sparrow": {
+    "scientific_name": "vesper_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical vesper sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "Vesper Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White crowned Sparrow": {
+    "scientific_name": "white_crowned_sparrow",
+    "family": "Corvidae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical white crowned sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "White crowned Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White throated Sparrow": {
+    "scientific_name": "white_throated_sparrow",
+    "family": "Passeridae",
+    "habitat": [
+      "Grasslands",
+      "Fields",
+      "Urban areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Grains",
+      "Insects"
+    ],
+    "size": "Small",
+    "migration": "Varies by species",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Conical bill",
+      "Streaked plumage",
+      "Ground forager"
+    ],
+    "call_description": "Typical white throated sparrow call",
+    "nesting": "Cup nest in vegetation",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide",
+    "interesting_facts": [
+      "White throated Sparrow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cape Glossy Starling": {
+    "scientific_name": "cape_glossy_starling",
+    "family": "Unknown",
+    "habitat": [
+      "Urban"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cape glossy starling features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cape glossy starling call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cape Glossy Starling is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Bank Swallow": {
+    "scientific_name": "bank_swallow",
+    "family": "Hirundinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive bank swallow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical bank swallow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Bank Swallow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Barn Swallow": {
+    "scientific_name": "barn_swallow",
+    "family": "Hirundinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive barn swallow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical barn swallow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Barn Swallow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cliff Swallow": {
+    "scientific_name": "cliff_swallow",
+    "family": "Hirundinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cliff swallow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cliff swallow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cliff Swallow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Tree Swallow": {
+    "scientific_name": "tree_swallow",
+    "family": "Hirundinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive tree swallow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical tree swallow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Tree Swallow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Scarlet Tanager": {
+    "scientific_name": "scarlet_tanager",
+    "family": "Thraupidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive scarlet tanager features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical scarlet tanager call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Scarlet Tanager is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Summer Tanager": {
+    "scientific_name": "summer_tanager",
+    "family": "Thraupidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive summer tanager features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical summer tanager call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Summer Tanager is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Artic Tern": {
+    "scientific_name": "artic_tern",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive artic tern features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical artic tern call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Artic Tern is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Black Tern": {
+    "scientific_name": "black_tern",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive black tern features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical black tern call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Black Tern is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Caspian Tern": {
+    "scientific_name": "caspian_tern",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive caspian tern features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical caspian tern call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Caspian Tern is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Common Tern": {
+    "scientific_name": "common_tern",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive common tern features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical common tern call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Common Tern is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Elegant Tern": {
+    "scientific_name": "elegant_tern",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive elegant tern features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical elegant tern call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Elegant Tern is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Forsters Tern": {
+    "scientific_name": "forsters_tern",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive forsters tern features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical forsters tern call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Forsters Tern is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Least Tern": {
+    "scientific_name": "least_tern",
+    "family": "Laridae",
+    "habitat": [
+      "Coastal"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive least tern features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical least tern call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Least Tern is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Green tailed Towhee": {
+    "scientific_name": "green_tailed_towhee",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive green tailed towhee features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical green tailed towhee call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Green tailed Towhee is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Brown Thrasher": {
+    "scientific_name": "brown_thrasher",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive brown thrasher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical brown thrasher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Brown Thrasher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Sage Thrasher": {
+    "scientific_name": "sage_thrasher",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive sage thrasher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical sage thrasher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Sage Thrasher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Black capped Vireo": {
+    "scientific_name": "black_capped_vireo",
+    "family": "Vireonidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive black capped vireo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical black capped vireo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Black capped Vireo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Blue headed Vireo": {
+    "scientific_name": "blue_headed_vireo",
+    "family": "Vireonidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive blue headed vireo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical blue headed vireo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Blue headed Vireo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Philadelphia Vireo": {
+    "scientific_name": "philadelphia_vireo",
+    "family": "Vireonidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive philadelphia vireo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical philadelphia vireo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Philadelphia Vireo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red eyed Vireo": {
+    "scientific_name": "red_eyed_vireo",
+    "family": "Vireonidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive red eyed vireo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical red eyed vireo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Red eyed Vireo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Warbling Vireo": {
+    "scientific_name": "warbling_vireo",
+    "family": "Vireonidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive warbling vireo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical warbling vireo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Warbling Vireo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White eyed Vireo": {
+    "scientific_name": "white_eyed_vireo",
+    "family": "Vireonidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white eyed vireo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white eyed vireo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White eyed Vireo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Yellow throated Vireo": {
+    "scientific_name": "yellow_throated_vireo",
+    "family": "Vireonidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive yellow throated vireo features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical yellow throated vireo call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Yellow throated Vireo is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Bay breasted Warbler": {
+    "scientific_name": "bay_breasted_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive bay breasted warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical bay breasted warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Bay breasted Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Black and white Warbler": {
+    "scientific_name": "black_and_white_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive black and white warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical black and white warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Black and white Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Black throated Blue Warbler": {
+    "scientific_name": "black_throated_blue_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive black throated blue warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical black throated blue warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Black throated Blue Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Blue winged Warbler": {
+    "scientific_name": "blue_winged_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive blue winged warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical blue winged warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Blue winged Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Canada Warbler": {
+    "scientific_name": "canada_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive canada warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical canada warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Canada Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cape May Warbler": {
+    "scientific_name": "cape_may_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cape may warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cape may warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cape May Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cerulean Warbler": {
+    "scientific_name": "cerulean_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cerulean warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cerulean warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cerulean Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Chestnut sided Warbler": {
+    "scientific_name": "chestnut_sided_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive chestnut sided warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical chestnut sided warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Chestnut sided Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Golden winged Warbler": {
+    "scientific_name": "golden_winged_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive golden winged warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical golden winged warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Golden winged Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Hooded Warbler": {
+    "scientific_name": "hooded_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive hooded warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical hooded warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Hooded Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Kentucky Warbler": {
+    "scientific_name": "kentucky_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive kentucky warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical kentucky warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Kentucky Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Magnolia Warbler": {
+    "scientific_name": "magnolia_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive magnolia warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical magnolia warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Magnolia Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Mourning Warbler": {
+    "scientific_name": "mourning_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive mourning warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical mourning warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Mourning Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Myrtle Warbler": {
+    "scientific_name": "myrtle_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive myrtle warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical myrtle warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Myrtle Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Nashville Warbler": {
+    "scientific_name": "nashville_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive nashville warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical nashville warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Nashville Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Orange crowned Warbler": {
+    "scientific_name": "orange_crowned_warbler",
+    "family": "Corvidae",
+    "habitat": [
+      "Urban"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive orange crowned warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical orange crowned warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Orange crowned Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Palm Warbler": {
+    "scientific_name": "palm_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive palm warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical palm warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Palm Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pine Warbler": {
+    "scientific_name": "pine_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive pine warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical pine warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Pine Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Prairie Warbler": {
+    "scientific_name": "prairie_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive prairie warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical prairie warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Prairie Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Prothonotary Warbler": {
+    "scientific_name": "prothonotary_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive prothonotary warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical prothonotary warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Prothonotary Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Swainson Warbler": {
+    "scientific_name": "swainson_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive swainson warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical swainson warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Swainson Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Tennessee Warbler": {
+    "scientific_name": "tennessee_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive tennessee warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical tennessee warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Tennessee Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Wilson Warbler": {
+    "scientific_name": "wilson_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive wilson warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical wilson warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Wilson Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Worm eating Warbler": {
+    "scientific_name": "worm_eating_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive worm eating warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical worm eating warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Worm eating Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Yellow Warbler": {
+    "scientific_name": "yellow_warbler",
+    "family": "Parulidae",
+    "habitat": [
+      "Forest"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive yellow warbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical yellow warbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Yellow Warbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Northern Waterthrush": {
+    "scientific_name": "northern_waterthrush",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive northern waterthrush features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical northern waterthrush call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Northern Waterthrush is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Louisiana Waterthrush": {
+    "scientific_name": "louisiana_waterthrush",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive louisiana waterthrush features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical louisiana waterthrush call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Louisiana Waterthrush is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Bohemian Waxwing": {
+    "scientific_name": "bohemian_waxwing",
+    "family": "Bombycillidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive bohemian waxwing features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical bohemian waxwing call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Bohemian Waxwing is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cedar Waxwing": {
+    "scientific_name": "cedar_waxwing",
+    "family": "Bombycillidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cedar waxwing features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cedar waxwing call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cedar Waxwing is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "American Three toed Woodpecker": {
+    "scientific_name": "american_three_toed_woodpecker",
+    "family": "Picidae",
+    "habitat": [
+      "Forests",
+      "Woodlands",
+      "Parks"
+    ],
+    "diet": [
+      "Insects",
+      "Larvae",
+      "Nuts",
+      "Berries"
+    ],
+    "size": "Small to large",
+    "migration": "Mostly resident",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Strong bill",
+      "Zygodactyl feet",
+      "Stiff tail feathers"
+    ],
+    "call_description": "Typical american three toed woodpecker call",
+    "nesting": "Cavity nester",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide except Australia",
+    "interesting_facts": [
+      "American Three toed Woodpecker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Pileated Woodpecker": {
+    "scientific_name": "pileated_woodpecker",
+    "family": "Picidae",
+    "habitat": [
+      "Forests",
+      "Woodlands",
+      "Parks"
+    ],
+    "diet": [
+      "Insects",
+      "Larvae",
+      "Nuts",
+      "Berries"
+    ],
+    "size": "Small to large",
+    "migration": "Mostly resident",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Strong bill",
+      "Zygodactyl feet",
+      "Stiff tail feathers"
+    ],
+    "call_description": "Typical pileated woodpecker call",
+    "nesting": "Cavity nester",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide except Australia",
+    "interesting_facts": [
+      "Pileated Woodpecker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red bellied Woodpecker": {
+    "scientific_name": "red_bellied_woodpecker",
+    "family": "Picidae",
+    "habitat": [
+      "Forests",
+      "Woodlands",
+      "Parks"
+    ],
+    "diet": [
+      "Insects",
+      "Larvae",
+      "Nuts",
+      "Berries"
+    ],
+    "size": "Small to large",
+    "migration": "Mostly resident",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Strong bill",
+      "Zygodactyl feet",
+      "Stiff tail feathers"
+    ],
+    "call_description": "Typical red bellied woodpecker call",
+    "nesting": "Cavity nester",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide except Australia",
+    "interesting_facts": [
+      "Red bellied Woodpecker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red cockaded Woodpecker": {
+    "scientific_name": "red_cockaded_woodpecker",
+    "family": "Picidae",
+    "habitat": [
+      "Forests",
+      "Woodlands",
+      "Parks"
+    ],
+    "diet": [
+      "Insects",
+      "Larvae",
+      "Nuts",
+      "Berries"
+    ],
+    "size": "Small to large",
+    "migration": "Mostly resident",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Strong bill",
+      "Zygodactyl feet",
+      "Stiff tail feathers"
+    ],
+    "call_description": "Typical red cockaded woodpecker call",
+    "nesting": "Cavity nester",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide except Australia",
+    "interesting_facts": [
+      "Red cockaded Woodpecker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red headed Woodpecker": {
+    "scientific_name": "red_headed_woodpecker",
+    "family": "Picidae",
+    "habitat": [
+      "Forests",
+      "Woodlands",
+      "Parks"
+    ],
+    "diet": [
+      "Insects",
+      "Larvae",
+      "Nuts",
+      "Berries"
+    ],
+    "size": "Small to large",
+    "migration": "Mostly resident",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Strong bill",
+      "Zygodactyl feet",
+      "Stiff tail feathers"
+    ],
+    "call_description": "Typical red headed woodpecker call",
+    "nesting": "Cavity nester",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide except Australia",
+    "interesting_facts": [
+      "Red headed Woodpecker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Downy Woodpecker": {
+    "scientific_name": "downy_woodpecker",
+    "family": "Picidae",
+    "habitat": [
+      "Forests",
+      "Woodlands",
+      "Parks"
+    ],
+    "diet": [
+      "Insects",
+      "Larvae",
+      "Nuts",
+      "Berries"
+    ],
+    "size": "Small to large",
+    "migration": "Mostly resident",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Strong bill",
+      "Zygodactyl feet",
+      "Stiff tail feathers"
+    ],
+    "call_description": "Typical downy woodpecker call",
+    "nesting": "Cavity nester",
+    "eggs": "2-6 eggs typical",
+    "range": "Worldwide except Australia",
+    "interesting_facts": [
+      "Downy Woodpecker is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Bewick Wren": {
+    "scientific_name": "bewick_wren",
+    "family": "Troglodytidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive bewick wren features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical bewick wren call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Bewick Wren is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cactus Wren": {
+    "scientific_name": "cactus_wren",
+    "family": "Troglodytidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cactus wren features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cactus wren call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cactus Wren is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Carolina Wren": {
+    "scientific_name": "carolina_wren",
+    "family": "Troglodytidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive carolina wren features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical carolina wren call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Carolina Wren is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "House Wren": {
+    "scientific_name": "house_wren",
+    "family": "Troglodytidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive house wren features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical house wren call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "House Wren is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Marsh Wren": {
+    "scientific_name": "marsh_wren",
+    "family": "Troglodytidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive marsh wren features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical marsh wren call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Marsh Wren is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Rock Wren": {
+    "scientific_name": "rock_wren",
+    "family": "Troglodytidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive rock wren features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical rock wren call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Rock Wren is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Winter Wren": {
+    "scientific_name": "winter_wren",
+    "family": "Troglodytidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive winter wren features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical winter wren call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Winter Wren is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Common Yellowthroat": {
+    "scientific_name": "common_yellowthroat",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive common yellowthroat features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical common yellowthroat call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Common Yellowthroat is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Asian Green Bee Eater": {
+    "scientific_name": "asian_green_bee_eater",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive asian green bee eater features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical asian green bee eater call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Asian Green Bee Eater is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Brown Headed Barbet": {
+    "scientific_name": "brown_headed_barbet",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive brown headed barbet features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical brown headed barbet call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Brown Headed Barbet is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Cattle Egret": {
+    "scientific_name": "cattle_egret",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive cattle egret features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical cattle egret call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Cattle Egret is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Common Tailorbird": {
+    "scientific_name": "common_tailorbird",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive common tailorbird features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical common tailorbird call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Common Tailorbird is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Common Kingfisher": {
+    "scientific_name": "common_kingfisher",
+    "family": "Alcedinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive common kingfisher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical common kingfisher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Common Kingfisher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Common Myna": {
+    "scientific_name": "common_myna",
+    "family": "Unknown",
+    "habitat": [
+      "Urban"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive common myna features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical common myna call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Common Myna is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Common Rosefinch": {
+    "scientific_name": "common_rosefinch",
+    "family": "Fringillidae",
+    "habitat": [
+      "Mountain"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive common rosefinch features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical common rosefinch call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Common Rosefinch is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Forest Wagtail": {
+    "scientific_name": "forest_wagtail",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive forest wagtail features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical forest wagtail call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Forest Wagtail is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Gray Wagtail": {
+    "scientific_name": "gray_wagtail",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive gray wagtail features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical gray wagtail call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Gray Wagtail is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Hoopoe": {
+    "scientific_name": "hoopoe",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive hoopoe features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical hoopoe call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Hoopoe is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "House Crow": {
+    "scientific_name": "house_crow",
+    "family": "Corvidae",
+    "habitat": [
+      "Urban"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive house crow features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical house crow call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "House Crow is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Indian Grey Hornbill": {
+    "scientific_name": "indian_grey_hornbill",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive indian grey hornbill features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical indian grey hornbill call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Indian Grey Hornbill is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Indian Peacock": {
+    "scientific_name": "Pavo cristatus",
+    "family": "Phasianidae",
+    "habitat": [
+      "Forests",
+      "Grasslands",
+      "Cultivated areas"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Small reptiles",
+      "Fruits"
+    ],
+    "size": "Large",
+    "migration": "Non-migratory",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Elaborate tail display",
+      "Iridescent plumage",
+      "Crown of feathers"
+    ],
+    "call_description": "Typical indian peacock call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Indian subcontinent",
+    "interesting_facts": [
+      "National bird of India",
+      "Males perform elaborate courtship displays",
+      "Can fly despite their size"
+    ]
+  },
+  "Indian Pitta": {
+    "scientific_name": "indian_pitta",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive indian pitta features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical indian pitta call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Indian Pitta is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Indian Roller": {
+    "scientific_name": "indian_roller",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive indian roller features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical indian roller call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Indian Roller is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Jungle Babbler": {
+    "scientific_name": "jungle_babbler",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive jungle babbler features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical jungle babbler call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Jungle Babbler is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Northern Lapwing": {
+    "scientific_name": "northern_lapwing",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive northern lapwing features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical northern lapwing call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Northern Lapwing is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Red Wattled Lapwing": {
+    "scientific_name": "red_wattled_lapwing",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive red wattled lapwing features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical red wattled lapwing call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Red Wattled Lapwing is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Ruddy Shelduck": {
+    "scientific_name": "ruddy_shelduck",
+    "family": "Unknown",
+    "habitat": [
+      "Wetland"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive ruddy shelduck features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical ruddy shelduck call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Ruddy Shelduck is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Rufous Treepie": {
+    "scientific_name": "rufous_treepie",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive rufous treepie features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical rufous treepie call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Rufous Treepie is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "Sarus Crane": {
+    "scientific_name": "sarus_crane",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive sarus crane features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical sarus crane call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "Sarus Crane is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White Breasted Kingfisher": {
+    "scientific_name": "white_breasted_kingfisher",
+    "family": "Alcedinidae",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white breasted kingfisher features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white breasted kingfisher call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White Breasted Kingfisher is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White Breasted Waterhen": {
+    "scientific_name": "white_breasted_waterhen",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white breasted waterhen features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white breasted waterhen call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White Breasted Waterhen is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  },
+  "White Wagtail": {
+    "scientific_name": "white_wagtail",
+    "family": "Unknown",
+    "habitat": [
+      "Various habitats"
+    ],
+    "diet": [
+      "Seeds",
+      "Insects",
+      "Fruits"
+    ],
+    "size": "Medium",
+    "migration": "Varies",
+    "conservation_status": "Least Concern",
+    "distinctive_features": [
+      "Distinctive white wagtail features",
+      "Unique plumage pattern",
+      "Characteristic call"
+    ],
+    "call_description": "Typical white wagtail call",
+    "nesting": "Varies by habitat",
+    "eggs": "2-6 eggs typical",
+    "range": "Found in suitable habitats",
+    "interesting_facts": [
+      "White Wagtail is a fascinating bird species",
+      "Well adapted to its environment",
+      "Important part of the ecosystem"
+    ]
+  }
+}

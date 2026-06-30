@@ -1,0 +1,42 @@
+{
+  "model_name": "Indian Bird Species Classifier",
+  "num_classes": 26,
+  "input_shape": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "validation_accuracy": 0.8319050669670105,
+  "top5_accuracy": 0.9749505519866943,
+  "model_size_mb": 2.712432861328125,
+  "species": [
+    "Asian-Green-Bee-Eater",
+    "Brown-Headed-Barbet",
+    "Cattle-Egret",
+    "Common Tailorbird",
+    "Common-Kingfisher",
+    "Common-Myna",
+    "Common-Rosefinch",
+    "Common-Tailorbird",
+    "Forest-Wagtail",
+    "Gray-Wagtail",
+    "Hoopoe",
+    "House-Crow",
+    "Indian-Grey-Hornbill",
+    "Indian-Peacock",
+    "Indian-Pitta",
+    "Indian-Roller",
+    "Jungle-Babbler",
+    "Northern-Lapwing",
+    "Pigeon",
+    "Red-Wattled-Lapwing",
+    "Ruddy-Shelduck",
+    "Rufous-Treepie",
+    "Sarus-Crane",
+    "White-Breasted-Kingfisher",
+    "White-Breasted-Waterhen",
+    "White-Wagtail"
+  ],
+  "training_date": "2025-12-13"
+}

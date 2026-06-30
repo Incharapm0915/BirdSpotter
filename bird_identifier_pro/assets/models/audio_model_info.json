@@ -1,0 +1,32 @@
+{
+  "model_name": "Distinct Birds Audio Model (10 species)",
+  "num_classes": 10,
+  "species": [
+    "Caspian Tern",
+    "Brown Thrasher",
+    "Rock Wren",
+    "Bronzed Cowbird",
+    "Black Tern",
+    "Rufous Hummingbird",
+    "Green Kingfisher",
+    "Hooded Oriole",
+    "Marsh Wren",
+    "Herring Gull"
+  ],
+  "samples_per_species": [
+    30,
+    30,
+    30,
+    16,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+  ],
+  "validation_accuracy": 0.1860465109348297,
+  "top5_accuracy": 0.4883720874786377,
+  "model_size_mb": 0.4581756591796875,
+  "note": "Trained on acoustically distinct birds"
+}

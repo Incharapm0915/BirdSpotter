@@ -1,0 +1,60 @@
+name: bird_identifier_pro
+description: AI-powered bird identification app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # AI & ML
+  tflite_flutter: ^0.10.4
+  image: ^4.1.7
+
+  # Media
+  camera: ^0.10.5+9
+  image_picker: ^1.0.7
+  record: ^5.0.4
+  audioplayers: ^5.2.1
+
+  # UI & Animation
+  flutter_animate: ^4.5.0
+  lottie: ^3.0.0
+  google_fonts: ^6.1.0
+  flutter_staggered_animations: ^1.1.1
+  shimmer: ^3.0.0
+
+  # Storage & State
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.2
+  provider: ^6.1.1
+
+  # Utilities
+  permission_handler: ^11.2.0
+  geolocator: ^10.1.0
+  share_plus: ^7.2.2
+  intl: ^0.19.0
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/
+    - assets/data/
+    - assets/images/
+    - assets/animations/
+
+  fonts:
+    - family: CustomIcons
+      fonts:
+        - asset: assets/fonts/CustomIcons.ttf

@@ -1,0 +1,21 @@
+{
+  "preprocessing_date": "2025-07-31T23:28:19.715311",
+  "dataset_path": "E:\\vinuu\\Biids\\bird_dataset",
+  "statistics": {
+    "total_species": 201,
+    "species_with_images": 200,
+    "species_with_audio": 177,
+    "total_images_processed": 11788,
+    "total_audio_processed": 354,
+    "image_errors": 0,
+    "audio_errors": 0
+  },
+  "settings": {
+    "image_size": [
+      224,
+      224
+    ],
+    "audio_duration": 15,
+    "sample_rate": 22050
+  }
+}

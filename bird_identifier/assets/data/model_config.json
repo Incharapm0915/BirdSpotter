@@ -1,0 +1,47 @@
+{
+  "models": {
+    "image_classifier": {
+      "filename": "bird_classifier.tflite",
+      "quantized_filename": "bird_classifier_quantized.tflite",
+      "input_size": 224,
+      "input_channels": 3,
+      "num_classes": 226,
+      "accuracy": 85.97,
+      "preprocessing": {
+        "normalize": true,
+        "means": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "stds": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      }
+    },
+    "audio_classifier": {
+      "filename": "bird_audio_model.tflite",
+      "quantized_filename": "bird_audio_model_quantized.tflite",
+      "input_size": [
+        128,
+        128,
+        1
+      ],
+      "num_classes": 226,
+      "accuracy": 62.5,
+      "preprocessing": {
+        "sample_rate": 22050,
+        "spectrogram_height": 128,
+        "spectrogram_width": 128
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "created_date": "2025-10-03T23:54:34.794328",
+    "total_species": 226,
+    "confidence_threshold": 0.1
+  }
+}
